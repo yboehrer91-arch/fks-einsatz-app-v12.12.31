@@ -1,0 +1,8 @@
+FKS Einsatzentscheidungs-App – Version 12.12.31 Fahrzeug bearbeiten
+
+Korrektur:
+- Fahrzeugmarker P/S/F können jetzt bearbeitet und umbenannt werden.
+- Fehler „Ungültiger Typ“ beim Bearbeiten von Fahrzeugmarkern behoben.
+- Farben und Kartenfunktionen aus 12.12.30 bleiben erhalten.
+
+Idee und Umsetzung: Yannick Boehrer
